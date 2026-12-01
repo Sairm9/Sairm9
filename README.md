@@ -1,4 +1,4 @@
-# Hi there, I'm Geetha surya sai (Sai Ram) 👋
+# Hi there, I'm Geetha surya satya sairam (Surya) 👋
 
 ### 👨‍💻 Mainframe & AWS Engineer | Full-Stack Web Developer
 
